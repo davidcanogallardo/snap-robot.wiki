@@ -24,7 +24,7 @@ cp .env.example .env
 
 **Pasos si usas docker:**  
 
-Y reemplaza los valores de las siguientes variables de entorno en ``.env``:
+Reemplaza los valores de las siguientes variables de entorno en ``.env``:
 ```
 DB_CONNECTION=mysql
 DB_HOST=mysql
