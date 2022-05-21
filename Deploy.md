@@ -24,7 +24,7 @@ cp .env.example .env
 
 **Pasos si usas docker:**
 
-Y reemplaza los valores de las siguientes variables de entorno en ``.env``:
+Reemplaza los valores de las siguientes variables de entorno en ``.env``:
 ```
 DB_CONNECTION=mysql
 DB_HOST=mysql
@@ -44,7 +44,7 @@ sudo ./vendor/bin/sail artisan migrate
 ```
 <br>
 
-**Pasos si no usas docker:**
+**Pasos si no usas docker:**  
 En ``.env`` pon el usuario y contraseña de tu usuario de MySQL
 ```
 DB_DATABASE=snapRobot
