@@ -22,7 +22,7 @@ cp .env.example .env
 ```
 <br>   
 
-**Pasos si usas docker:**
+**Pasos si usas docker:**  
 
 Y reemplaza los valores de las siguientes variables de entorno en ``.env``:
 ```
@@ -44,7 +44,7 @@ sudo ./vendor/bin/sail artisan migrate
 ```
 <br>
 
-**Pasos si no usas docker:**
+**Pasos si no usas docker:**  
 En ``.env`` pon el usuario y contraseña de tu usuario de MySQL
 ```
 DB_DATABASE=snapRobot
@@ -88,31 +88,8 @@ sudo ./vendor/bin/sail up -d
 
 ## Levantar node:
 **Navega ``./server`` y crear este dockerfile:**
-
 ```
-FROM node:16
-WORKDIR /usr/src/app
-
-# Install app dependencies
-# A wildcard is used to ensure both package.json AND package-lock.json are copied
-# where available (npm@5+)
-COPY package*.json ./
-
-RUN npm install
-# If you are building your code for production
-# RUN npm ci --only=production
-
-# Bundle app source
-COPY . .
-
-EXPOSE 3000
-CMD [ "node", "server.js" ]
-```
-
-Y ejecuta:
-```
-sudo docker build . -t noderobot:noderobot
-sudo docker run --name noderobot -p 3333:3000 -d noderobot:noderobot
+node server.js
 ```
 
 
@@ -174,9 +151,35 @@ sudo ./vendor/bin/sail up -d
 
 ## Levantar node:
 **Navega ``./server`` y ejecuta:**
+
 ```
-node server.js
+FROM node:16
+WORKDIR /usr/src/app
+
+# Install app dependencies
+# A wildcard is used to ensure both package.json AND package-lock.json are copied
+# where available (npm@5+)
+COPY package*.json ./
+
+RUN npm install
+# If you are building your code for production
+# RUN npm ci --only=production
+
+# Bundle app source
+COPY . .
+
+EXPOSE 3000
+CMD [ "node", "server.js" ]
 ```
+
+Y ejecuta:
+```
+sudo docker build . -t noderobot:noderobot
+sudo docker run --name noderobot -p 3333:3000 -d noderobot:noderobot
+```
+
+
+
 
 
 ## Levantar frontend:
