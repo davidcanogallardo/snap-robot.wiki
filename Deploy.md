@@ -175,7 +175,7 @@ CMD [ "node", "server.js" ]
 Y ejecuta:
 ```bash
 sudo docker build . -t noderobot2:noderobot2
-sudo docker run --name noderobot -p 3333:3000 -d noderobot2:noderobot2
+sudo docker run --name noderobot2 -p 3333:3000 -d noderobot2:noderobot2
 ```
 
 
