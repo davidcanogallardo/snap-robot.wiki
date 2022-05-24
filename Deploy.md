@@ -1,9 +1,9 @@
 # Requerimientos
-- Nodejs
-- PHP8
+- [Node.js](https://nodejs.org/en/download/)
+- [PHP8](https://www.php.net/downloads.php)
 - [Composer](https://getcomposer.org/download/)
 - Docker (opcional)
-- MySQL (si no usas Docker)
+- [MySQL(si no usas Docker)](https://www.mysql.com/downloads/)
 
 # Preparar entorno
 Descarga el proyecto:
@@ -116,9 +116,11 @@ export default axios;
 ```
 </details>
 <br>
+
 Y luego poner la URL del node en ``./frontend/public/env.js``:
 ```jsx
 window.socketUrl = "<url node>"
+window.apiUrl = "<url del backend>/api/"
 window.snapUrl = "./snap.html"
 window.armUrl = "./arm.html"
 ```
@@ -129,6 +131,7 @@ El node usa el puerto 3333:
 
 ```jsx
 window.socketUrl = "ws://localhost:3333"
+window.apiUrl = "http://127.0.0.1:1111/api/"
 window.snapUrl = "./snap.html"
 window.armUrl = "./arm.html"
 ```
@@ -195,6 +198,7 @@ export default axios;
 Y luego poner la URL del node en ``./frontend/public/env.js``:
 ```jsx
 window.socketUrl = "wss://node.snap-robot.es"
+window.apiUrl = "https://api.snap-robot.es/api/"
 window.snapUrl = "https://arm.snap-robot.es/snap.html"
 window.armUrl = "https://arm.snap-robot.es/arm.html"
 ```
